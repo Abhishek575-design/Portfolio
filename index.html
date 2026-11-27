@@ -367,6 +367,65 @@ section{position:relative}
 .work .wbot p{min-height:4.65em}
 .work .wmets{margin-top:auto!important;padding-top:18px;display:grid;grid-template-columns:1fr 1fr;gap:16px}
 .work .wmets small{white-space:nowrap}
+
+.stk{position:relative;margin-top:10px}
+.sc{position:sticky;top:calc(96px + var(--i)*18px);display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:34px;align-items:center;min-height:520px;margin-bottom:40px;padding:48px 0 48px 52px;border-radius:30px;overflow:hidden;text-decoration:none;color:var(--ink);background:var(--bg);box-shadow:0 -12px 40px -24px rgba(21,34,63,.35),0 0 0 1px rgba(21,34,63,.06)}
+.sc:last-child{margin-bottom:0}
+.sc.a{--bg:#E9E3FA;--ac:#5B47C9}.sc.v{--bg:#DCEEE4;--ac:#1C7A4B}.sc.t{--bg:#F6E3D7;--ac:#B4541A}
+.sc-co{font-size:13.5px;font-weight:600;color:var(--ac)}
+.sc h3{font-family:var(--serif);font-size:clamp(38px,4.2vw,60px);font-weight:600;letter-spacing:-.03em;line-height:1;margin-top:12px}
+.sc p{margin-top:16px;font-size:16.5px;line-height:1.55;color:var(--ink2);max-width:440px}
+.sc-m{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:24px;padding-top:20px;border-top:1px solid rgba(21,34,63,.12);max-width:440px}
+.sc-m small,.sc-i small{display:block;font-size:12px;font-weight:600;color:#5B6680}
+.sc-m span,.sc-i span{display:block;margin-top:4px;font-size:15px;font-weight:600;color:var(--ink)}
+.sc-i{margin-top:16px;max-width:440px}
+.sc-go{display:inline-flex;align-items:center;gap:12px;margin-top:26px;font-weight:700;font-size:15px;color:var(--ink)}
+.sc-go i{width:38px;height:38px;border-radius:50%;background:var(--ink);color:#fff;display:grid;place-items:center;transition:transform .3s}
+.sc-go svg{width:16px;height:16px}.sc:hover .sc-go i{transform:translateX(4px)}
+.sc-v{position:relative;align-self:stretch;min-height:380px}
+.sc-w{position:absolute;left:0;top:50%;width:122%;transform:translateY(-50%);background:#fff;border-radius:16px;overflow:hidden;box-shadow:0 40px 70px -30px rgba(21,34,63,.45),0 0 0 1px rgba(21,34,63,.08);transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+.sc:hover .sc-w{transform:translate(-8px,-50%)}
+.sc-b{display:flex;align-items:center;gap:6px;padding:10px 14px;background:#F3F5FA;border-bottom:1px solid #E3E7F0}
+.sc-b i{width:9px;height:9px;border-radius:50%;background:#D3D9E6}
+.sc-b span{margin-left:8px;font-family:var(--mono);font-size:11px;color:#6B7690;background:#fff;padding:2px 9px;border-radius:5px}
+.sc-w img{display:block;width:100%;height:auto}
+[data-theme=dark] .sc.a{--bg:#221E46;--ac:#B6A8FF}[data-theme=dark] .sc.v{--bg:#14302A;--ac:#7FD3A2}[data-theme=dark] .sc.t{--bg:#3A2320;--ac:#FFB27A}
+[data-theme=dark] .sc-go i{background:#fff;color:#15223F}[data-theme=dark] .sc-m small,[data-theme=dark] .sc-i small{color:#AEB8D6}
+@media (max-width:860px){.sc{position:relative;top:auto;grid-template-columns:1fr;gap:20px;min-height:0;padding:30px 0 0 24px;margin-bottom:22px}.sc-t{padding-right:24px}.sc-v{min-height:220px}.sc-w{top:0;transform:none;width:130%}.sc:hover .sc-w{transform:none}}
+@media (prefers-reduced-motion:reduce){.sc{position:relative;top:auto}}
+
+.work.wstk{display:block!important}
+.wstk .wc{position:sticky;top:calc(96px + var(--i)*18px);display:grid!important;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:30px;align-items:center;min-height:500px;margin-bottom:40px;padding:34px 0 34px 40px!important;box-shadow:0 -14px 40px -26px rgba(21,34,63,.4)}
+.wstk .wc:last-child{margin-bottom:0}
+.wstk .wl{display:flex;flex-direction:column;align-self:stretch}
+.wstk .wtop{padding-right:6px}
+.wstk .wbot{margin:auto 0 0!important;padding:30px 0 0!important;background:none!important;display:block}
+.wstk .wbot h3{font-size:clamp(40px,4.4vw,64px)!important}
+.wstk .wbot p{min-height:0;max-width:420px;font-size:16px}
+.wstk .wmets{display:flex!important;gap:34px;margin-top:22px!important;padding-top:0}
+.wstk .wmets b{font-size:30px}
+.wstk .wc .mk{margin:0!important;width:118%!important;align-self:center}
+.wstk .wc .mk-s{aspect-ratio:16/10.5}
+@media (max-width:860px){.wstk .wc{position:relative;top:auto;grid-template-columns:1fr;min-height:0;padding:24px 0 26px 22px!important;margin-bottom:22px}.wstk .wl{padding-right:22px}.wstk .wc .mk{width:115%!important}.wstk .wbot{padding-top:18px!important}}
+@media (prefers-reduced-motion:reduce){.wstk .wc{position:relative;top:auto}}
+.wstk .wgo{display:inline-flex;align-items:center;gap:14px;margin-top:26px;font-weight:700;font-size:16px;color:var(--ink)}
+.wstk .wgo .arr{width:52px;height:52px;background:var(--ink);border-color:var(--ink);color:#fff;transition:transform .3s}
+.wstk .wgo .arr svg{width:18px;height:18px}
+.wstk .wgo .arr{position:relative;overflow:hidden;transition:background .35s,border-color .35s,transform .35s cubic-bezier(.3,1.5,.5,1)}
+.wstk .wgo .arr i{position:absolute;inset:0;display:grid;place-items:center;transition:transform .45s cubic-bezier(.6,0,.2,1)}
+.wstk .wgo .arr .a2{transform:translateX(-130%)}
+.wstk .wc:hover .wgo .arr{background:#1F4FD8;border-color:#1F4FD8;transform:scale(1.12)}
+.wstk .wc:hover .wgo .arr .a1{transform:translateX(130%)}
+.wstk .wc:hover .wgo .arr .a2{transform:translateX(0)}
+.wstk .wgo-t{transition:transform .35s,color .35s}
+.wstk .wc:hover .wgo-t{transform:translateX(6px);color:#1F4FD8}
+.wstk .wgo .arr .a1 svg{animation:nudge 2.4s ease-in-out infinite}
+.wstk .wc:hover .wgo .arr .a1 svg{animation:none}
+@keyframes nudge{0%,60%,100%{transform:translateX(0)}70%{transform:translateX(5px)}80%{transform:translateX(0)}88%{transform:translateX(3px)}}
+@media (prefers-reduced-motion:reduce){.wstk .wgo .arr .a1 svg{animation:none}}
+[data-theme=dark] .wstk .wgo .arr{background:#fff;border-color:#fff;color:#15223F}
+.wstk .wc:hover .wgo .arr svg{transform:none!important}.wstk .wc:hover .wgo .arr{color:#fff}
+@media (max-width:860px){.ask{grid-template-columns:minmax(0,1fr)!important;padding:30px 22px!important}.ask>*{min-width:0}}
 </style>
 </head>
 <body>
@@ -401,7 +460,7 @@ section{position:relative}
   <div class="obj o-chat" data-depth="22" aria-hidden="true"><div class="bob"><svg viewBox="0 0 130 110"><rect x="6" y="8" width="92" height="56" rx="18" fill="#4A154B"/><path d="M28 64v18l18-18z" fill="#4A154B"/><circle cx="34" cy="36" r="5" fill="#fff"/><circle cx="52" cy="36" r="5" fill="#fff"/><circle cx="70" cy="36" r="5" fill="#fff"/><rect x="44" y="46" width="80" height="50" rx="16" fill="#fff"/><path d="M104 96v12l-14-12z" fill="#fff"/><path d="M62 70l8 8 16-16" fill="none" stroke="#1E8E4E" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg></div></div>
 
   <div class="wrap hin">
-    <span class="tagpill rv">Messy work in. Calm tools out.</span>
+    <span class="tagpill rv">Complex work in. Simple tools out.</span>
     <h1 class="h1 px rv">I'm Abhishek Kulkarni.</h1>
     <p class="h1b px-s rv" aria-live="polite"><span id="rot">I design products people love to use.</span><span class="caret" aria-hidden="true"></span></p>
     <p class="lede rv"><b>Product designer, 8+ years in HR tech and B2B SaaS.</b> I turn spreadsheets, chat threads and manual workarounds into products operations teams trust, and I design AI that people can check.</p>
@@ -421,21 +480,21 @@ section{position:relative}
 <!-- WORK -->
 <section class="sec" id="work"><div class="wrap">
   <div class="sh rv"><h2 class="h2 px">Glimpse of what I’ve worked on.</h2></div>
-  <div class="work">
-    <a class="wc a rv" href="/albus.html">
-      <div class="wtop"><span class="idx">01 / 03</span><span class="arr"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 12 12 4M5 4h7v7"/></svg></span></div>
+  <div class="work wstk">
+    <a class="wc a rv" style="--i:0" href="/albus.html">
+      <div class="wl"><div class="wtop"><span class="idx">01 / 03</span></div>
+      <div class="wbot"><span class="cat">AI assistant · Slack + web</span><h3 class="px">Albus</h3><p>An assistant that answers from the company wiki and takes actions in Jira, but only after the user confirms.</p><div class="wmets"><div><b>4.8/5</b><small>Product Hunt</small></div><div><b>#4</b><small>Product of the day</small></div></div><span class="wgo"><span class="arr"><i class="a1"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 8h10M9 4l4 4-4 4"/></svg></i><i class="a2"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 8h10M9 4l4 4-4 4"/></svg></i></span><span class="wgo-t">View case study</span></span></div></div>
       <div class="mk" aria-hidden="true"><div class="mk-b"><i></i><i></i><i></i><span>app.askalbus.ai</span></div><div class="mk-s"><img src="card-albus.jpg" alt="" loading="lazy"></div></div>
-      <div class="wbot"><span class="cat">AI assistant · Slack + web</span><h3 class="px">Albus</h3><p>An assistant that answers from the company wiki and takes actions in Jira, but only after the user confirms.</p><div class="wmets"><div><b>4.8/5</b><small>Product Hunt</small></div><div><b>#4</b><small>Product of the day</small></div></div></div>
     </a>
-    <a class="wc v rv" href="/vendor.html">
-      <div class="wtop"><span class="idx">02 / 03</span><span class="arr"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 12 12 4M5 4h7v7"/></svg></span></div>
+    <a class="wc v rv" style="--i:1" href="/vendor.html">
+      <div class="wl"><div class="wtop"><span class="idx">02 / 03</span></div>
+      <div class="wbot"><span class="cat">Internal ops tool · HR tech</span><h3 class="px">Vendor management</h3><p>Five spreadsheets and endless chat threads became one calm system for Ops.</p><div class="wmets"><div><b>80%</b><small>faster onboarding</small></div><div><b>82%</b><small>fewer data errors</small></div></div><span class="wgo"><span class="arr"><i class="a1"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 8h10M9 4l4 4-4 4"/></svg></i><i class="a2"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 8h10M9 4l4 4-4 4"/></svg></i></span><span class="wgo-t">View case study</span></span></div></div>
       <div class="mk" aria-hidden="true"><div class="mk-b"><i></i><i></i><i></i><span>ops.vendors</span></div><div class="mk-s"><img src="card-vendor.jpg" alt="" loading="lazy"></div></div>
-      <div class="wbot"><span class="cat">Internal ops tool · HR tech</span><h3 class="px">Vendor management</h3><p>Five spreadsheets and endless chat threads became one calm system for Ops.</p><div class="wmets"><div><b>80%</b><small>faster onboarding</small></div><div><b>82%</b><small>fewer data errors</small></div></div></div>
     </a>
-    <a class="wc s1 rv" href="/teamlease.html">
-      <div class="wtop"><span class="idx">03 / 03</span><span class="arr"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 12 12 4M5 4h7v7"/></svg></span></div>
+    <a class="wc s1 rv" style="--i:2" href="/teamlease.html">
+      <div class="wl"><div class="wtop"><span class="idx">03 / 03</span></div>
+      <div class="wbot"><span class="cat">Payroll · Enterprise</span><h3 class="px">TeamLease payroll</h3><p>One dashboard for payroll teams to process dues and tag payments, with fewer manual checks.</p><div class="wmets"><div><b>30%</b><small>fewer manual corrections</small></div><div><b>16K+</b><small>people using it</small></div></div><span class="wgo"><span class="arr"><i class="a1"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 8h10M9 4l4 4-4 4"/></svg></i><i class="a2"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 8h10M9 4l4 4-4 4"/></svg></i></span><span class="wgo-t">View case study</span></span></div></div>
       <div class="mk" aria-hidden="true"><div class="mk-b"><i></i><i></i><i></i><span>payroll.teamlease</span></div><div class="mk-s"><img src="card-tl.jpg" alt="" loading="lazy"></div></div>
-      <div class="wbot"><span class="cat">Payroll · Enterprise</span><h3 class="px">TeamLease payroll</h3><p>One dashboard for payroll teams to process dues and tag payments, with fewer manual checks.</p><div class="wmets"><div><b>30%</b><small>fewer manual corrections</small></div><div><b>16k+</b><small>people using it</small></div></div></div>
     </a>
   </div>
 </div></section>
@@ -481,7 +540,7 @@ section{position:relative}
 <!-- PROCESS -->
 <section class="sec proc" id="process"><div class="wrap">
   <div class="pr-wrap rv">
-    <div class="pr-l"><h2 class="h2 px">From mess to calm.</h2><p class="t">Six steps I repeat on every project, from sitting with the team to shipping and measuring.</p>
+    <div class="pr-l"><h2 class="h2 px">From idea to impact.</h2><p class="t">Six steps I repeat on every project, from sitting with the team to shipping and measuring.</p>
       <p class="pr-now" aria-live="polite"><b id="prName">Research</b><span id="prDesc">Sit with the ops teams and watch how the work really happens.</span></p></div>
     <div class="pr-r" id="prWheel" aria-label="My design process"><ol><li class="ps" data-d="Sit with the ops teams and watch how the work really happens."><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg>Research</li><li class="ps" data-d="Map the journey, the edge cases and where things break."><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="5" cy="6" r="2"/><circle cx="19" cy="18" r="2"/><path d="M7 6h6a3 3 0 0 1 0 6h-2a3 3 0 0 0 0 6h6"/></svg>Mapping</li><li class="ps" data-d="Explore options fast and pick the calmest path."><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0 0 12 3z"/></svg>Ideation</li><li class="ps" data-d="Build clickable prototypes, often in code with AI."><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="14" rx="2.5"/><path d="M8 21h8M10 9l-2 2 2 2M14 9l2 2-2 2"/></svg>Prototyping</li><li class="ps" data-d="Put it in front of real users and fix what trips them up."><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6M10 3v6l-5 9a2 2 0 0 0 1.7 3h10.6a2 2 0 0 0 1.7-3l-5-9V3M7.5 15h9"/></svg>Testing</li><li class="ps" data-d="Hand off cleanly and measure what changed."><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 15c-1.5 1.5-2 4-2 6 2 0 4.5-.5 6-2M12 15l-3-3c1.5-4 4.5-8 11-9-1 6.5-5 9.5-9 11zM15 9h.01"/></svg>Launching</li></ol></div>
   </div>
@@ -495,7 +554,7 @@ section{position:relative}
       <svg class="route" viewBox="0 0 520 300" fill="none" aria-hidden="true"><path d="M70 230C120 300 210 260 230 190S330 60 420 110" stroke="#9AA6C0" stroke-width="2" stroke-dasharray="6 7"/><rect x="226" y="186" width="9" height="9" fill="#E5484D"/><rect x="416" y="106" width="9" height="9" fill="#E5484D"/></svg>
       <figure class="pc p1" style="--r:-6deg;width:150px"><img src="bp-me.jpg" alt="Abhishek in a garden at night" loading="lazy"><figcaption>Me</figcaption></figure><figure class="pc p2" style="--r:3deg;width:220px"><img src="bp-summit.jpg" alt="Group photo on stage at the TSOW People Leaders Summit 2026" loading="lazy"><figcaption>Community summit</figcaption></figure><figure class="pc p3" style="--r:-3deg;width:210px"><img src="bp-workation.jpg" alt="Team working on laptops on a terrace with mountains behind" loading="lazy"><figcaption>Team workation</figcaption></figure>
     </div>
-    <div class="bp-txt"><p>I'm based in Bangalore and have been designing since 2016. Somewhere between payroll dashboards and AI assistants, I found my thing: making messy, everyday work feel calm. I do my best work close to the people who use it, from team workations to HR community events.</p></div>
+    <div class="bp-txt"><p>I'm based in Bangalore and have been designing since 2016. Somewhere between payroll dashboards and AI assistants, I found my thing: making complex, everyday work feel simple. I do my best work close to the people who use it, from team workations to HR community events.</p></div>
   </div>
   <div class="bp-row rev rv">
     <div class="bp-txt"><p>Outside work, I play weekend cricket and take any excuse to get outdoors, from paragliding to sunrise walks by the sea. It's where I reset, and usually where the next idea shows up.</p></div>
@@ -511,7 +570,7 @@ section{position:relative}
 
 <footer class="foot" id="contact">
   <div class="wrap">
-    <h2 class="h2 px rv">Got a messy problem? Let's make it calm.</h2>
+    <h2 class="h2 px rv">Have a complex problem? Let's make it simple.</h2>
     <p class="t rv">I'm open to product design roles in Bangalore or remote. Usually replies within a day.</p>
     <div class="hbtns rv"><a class="cta big" href="mailto:kulkarni29.abhishek@gmail.com">Email me <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 12 12 4M5 4h7v7"/></svg></a><a class="tlink" href="https://www.linkedin.com/in/abhishek-kulkarni-9b721b113" target="_blank" rel="noopener">LinkedIn <svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 12 12 4M5 4h7v7"/></svg></a></div>
     <div class="fl"><span id="clock">Bangalore</span><nav><a href="/resume.pdf" target="_blank" rel="noopener">Résumé</a><a href="https://www.linkedin.com/in/abhishek-kulkarni-9b721b113" target="_blank" rel="noopener">LinkedIn</a><a href="https://www.instagram.com/abeeykulkarni" target="_blank" rel="noopener">Instagram</a></nav><span>© 2026 Abhishek Kulkarni</span></div>

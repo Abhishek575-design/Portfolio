@@ -427,9 +427,9 @@ body{background:var(--paper)}
 @keyframes drift{from{transform:translateX(-10vw)}to{transform:translateX(10vw)}}
 .dith{position:absolute;left:0;right:0;top:300px;height:500px;background-image:radial-gradient(rgba(255,255,255,.55) 1px,transparent 1.3px);background-size:7px 7px;-webkit-mask:linear-gradient(transparent,#000 40%,transparent);mask:linear-gradient(transparent,#000 40%,transparent)}
 .fo{position:absolute;z-index:3;filter:drop-shadow(0 16px 20px rgba(21,34,63,.2));will-change:transform}
-.fo .bob{animation:bob 6s ease-in-out infinite}.vf2 .bob{animation-delay:-2s}.vf3 .bob{animation-delay:-3.5s}.vf4 .bob{animation-delay:-1s}
+.fo .bob{animation:bob 6s ease-in-out infinite}.hfl2 .bob{animation-delay:-2s}.hfl3 .bob{animation-delay:-3.5s}.hfl4 .bob{animation-delay:-1s}
 @keyframes bob{50%{transform:translateY(-12px) rotate(3deg)}}
-.vf1{left:6%;top:140px}.vf2{right:6%;top:130px;width:clamp(70px,8vw,112px)}.vf3{left:7%;top:520px}.vf4{right:7%;top:500px;width:clamp(56px,6vw,86px)}
+.hfl1{left:6%;top:140px}.hfl2{right:6%;top:130px;width:clamp(70px,8vw,112px)}.hfl3{left:7%;top:520px}.hfl4{right:7%;top:500px;width:clamp(56px,6vw,86px)}
 .tile{width:58px;height:58px;border-radius:16px;background:#fff;display:grid;place-items:center;transform:rotate(-8deg)}
 .tile img{width:30px;height:30px}
 .chip{display:inline-flex;align-items:center;gap:8px;background:#1E8E4E;color:#fff;font-weight:700;font-size:15px;padding:11px 18px;border-radius:12px;transform:rotate(6deg)}
@@ -463,19 +463,19 @@ h2 em{color:inherit}
 .vf h2{margin:0 auto;max-width:900px;font-size:clamp(40px,5.4vw,80px);line-height:1}
 .vf p{margin:22px auto 0;max-width:520px;font-size:18px;line-height:1.6;color:#40506E}
 .vfb{display:flex;gap:26px;justify-content:center;align-items:center;margin-top:34px;flex-wrap:wrap}
-.vf .tl{display:inline-flex;gap:10px;align-items:center;font-weight:700;font-size:17px;color:#6E5410;text-decoration:none}
+.vf .tl{display:inline-flex;gap:10px;align-items:center;font-weight:700;font-size:17px;color:#1F4FD8;text-decoration:none}
 .vf .tl svg{width:14px;height:14px}
 .vfl{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;margin-top:110px;padding-top:22px;border-top:1px solid var(--line);font-weight:600;font-size:14.5px;color:#40506E}
 .vfl nav{display:flex;gap:22px}.vfl a{color:inherit;text-decoration:none}
 .toc{top:110px}
-@media (max-width:980px){.nvl{display:none}.fo{transform:scale(.7)}.vf1{left:-2%}.vf3{display:none}.vf4{display:none}.vf2{right:-3%}}
+@media (max-width:980px){.nvl{display:none}.fo{transform:scale(.7)}.hfl1{left:-2%}.hfl3{display:none}.hfl4{display:none}.hfl2{right:-3%}}
 @media (max-width:700px){.fo{display:none}}
 @media (max-width:560px){.nv .gcta{padding:10px 16px;font-size:14px}}
 
 .chip.esc{background:#E8A33D;color:#2A1F04;transform:rotate(-6deg)}.chip.esc i{background:#2A1F04}
 .res>div{background:linear-gradient(160deg,#0F3328,#17503D 60%,#22694F);border-radius:20px}
 .res b{color:#fff}
-.vf1 svg{width:clamp(80px,8vw,112px)}
+.hfl1 svg{width:clamp(80px,8vw,112px)}
 
 .vh{position:relative;margin:56px auto 0;max-width:1080px;padding:0 40px}
 .vh-win{position:relative;z-index:1;background:#fff;border-radius:16px;overflow:hidden;box-shadow:0 60px 100px -40px rgba(21,34,63,.55),0 0 0 1px rgba(21,34,63,.08)}
@@ -483,18 +483,19 @@ h2 em{color:inherit}
 .vh-bar i{width:10px;height:10px;border-radius:50%;background:#D3D9E6}
 .vh-bar span{margin-left:10px;font-family:var(--mono);font-size:12px;color:#6B7690;background:#fff;padding:3px 10px;border-radius:6px}
 .vh-win img{display:block;width:100%;height:auto}
-.vf{position:absolute;z-index:2;height:auto;width:max-content;max-width:260px;text-align:left;line-height:1.35;background:#fff;border-radius:16px;box-shadow:0 24px 44px -18px rgba(21,34,63,.45),0 0 0 1px rgba(21,34,63,.06);padding:14px 18px;font-size:13px;color:#56607A;animation:vfl 6s ease-in-out infinite}
-.vf b{color:#15223F}
-.vf1{left:-8px;top:18%;display:flex;flex-direction:column;gap:2px}.vf1 b{font-family:var(--serif,Georgia);font-size:34px;line-height:1;color:#1C7A4B}
-.vf2{right:-14px;top:9%;display:flex;gap:12px;align-items:center;animation-delay:-2s}.vf2 b{display:block;font-size:14px}
-.vf2 .ok{width:30px;height:30px;border-radius:50%;background:#E6F5EC;color:#1F9254;display:grid;place-items:center;flex:none}.vf2 .ok svg{width:16px;height:16px}
-.vf3{right:-20px;bottom:14%;top:auto;left:auto;display:flex;flex-direction:column;gap:3px;animation-delay:-4s}.vf3 .lbl{font-size:12px}.vf3 b{font-size:26px;line-height:1}.vf3 em{font-style:normal;font-size:12px;color:#1F9254;font-weight:600}
-.vf4{left:6%;bottom:-18px;top:auto;right:auto;height:auto;display:flex;align-items:center;gap:8px;font-weight:600;color:#15223F;border-radius:99px;padding:11px 16px;animation-delay:-3s}
-.vf4 .dot{width:8px;height:8px;border-radius:50%;background:#1F4FD8}
+.hfl{position:absolute;z-index:2;height:auto;width:max-content;max-width:260px;text-align:left;line-height:1.35;background:#fff;border-radius:16px;box-shadow:0 24px 44px -18px rgba(21,34,63,.45),0 0 0 1px rgba(21,34,63,.06);padding:14px 18px;font-size:13px;color:#56607A;animation:vfl 6s ease-in-out infinite}
+.hfl b{color:#15223F}
+.hfl1{left:-8px;top:18%;display:flex;flex-direction:column;gap:2px}.hfl1 b{font-family:var(--serif,Georgia);font-size:34px;line-height:1;color:#1C7A4B}
+.hfl2{right:-14px;top:9%;display:flex;gap:12px;align-items:center;animation-delay:-2s}.hfl2 b{display:block;font-size:14px}
+.hfl2 .ok{width:30px;height:30px;border-radius:50%;background:#E6F5EC;color:#1F9254;display:grid;place-items:center;flex:none}.hfl2 .ok svg{width:16px;height:16px}
+.hfl3{right:-20px;bottom:14%;top:auto;left:auto;display:flex;flex-direction:column;gap:3px;animation-delay:-4s}.hfl3 .lbl{font-size:12px}.hfl3 b{font-size:26px;line-height:1}.hfl3 em{font-style:normal;font-size:12px;color:#1F9254;font-weight:600}
+.hfl4{left:6%;bottom:-18px;top:auto;right:auto;height:auto;display:flex;align-items:center;gap:8px;font-weight:600;color:#15223F;border-radius:99px;padding:11px 16px;animation-delay:-3s}
+.hfl4 .dot{width:8px;height:8px;border-radius:50%;background:#1F4FD8}
 @keyframes vfl{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
-@media (prefers-reduced-motion:reduce){.vf{animation:none}}
-@media (max-width:760px){.vh{padding:0 10px;margin-top:36px}.vf{padding:9px 12px;font-size:11px;border-radius:12px}.vf1{left:-4px;top:auto;bottom:-26px}.vf1 b{font-size:22px}.vf2{right:-4px;top:-22px}.vf2 .ok{width:22px;height:22px}.vf2 b{font-size:12px}.f3,.vf4{display:none}}
-@media (max-width:760px){.vh .vf{display:none!important}}
+@media (prefers-reduced-motion:reduce){.hfl{animation:none}}
+@media (max-width:760px){.vh{padding:0 10px;margin-top:36px}.hfl{padding:9px 12px;font-size:11px;border-radius:12px}.hfl1{left:-4px;top:auto;bottom:-26px}.hfl1 b{font-size:22px}.hfl2{right:-4px;top:-22px}.hfl2 .ok{width:22px;height:22px}.hfl2 b{font-size:12px}.f3,.hfl4{display:none}}
+@media (max-width:760px){.vh .hfl{display:none!important}}
+@media (max-width:760px){.next{padding-bottom:110px!important}.next .arr{right:auto;left:clamp(28px,5vw,56px);bottom:24px;width:60px;height:60px}.demo{grid-template-columns:minmax(0,1fr)!important}}
 </style>
 </head>
 <body>
@@ -523,10 +524,10 @@ h2 em{color:inherit}
   <p class="lede">Rebuilding the vendor management module of SpringVerify's Super Admin portal — so Ops can onboard vendors, see performance and resolve escalations in one place instead of across spreadsheets and chat threads.</p>
   <div class="vh reveal" id="heroMock">
     <div class="vh-win"><div class="vh-bar"><i></i><i></i><i></i><span>admin.springverify.com/vendors</span></div><img src="after-overview.jpg" alt="The redesigned vendor management overview: active vendors, checks completed, SLA compliance and vendors at risk, with a table of check types" loading="eager"></div>
-    <div class="vf vf1" aria-hidden="true"><b>80%</b><span>faster vendor onboarding</span></div>
-    <div class="vf vf2" aria-hidden="true"><i class="ok"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m3.5 8.5 3 3 6-7"/></svg></i><div><b>Escalation logged</b><span>Owner assigned · ETA 2 days</span></div></div>
-    <div class="vf vf3" aria-hidden="true"><span class="lbl">SLA compliance</span><b>92%</b><em>↑ 2.1% vs last month</em></div>
-    <div class="vf vf4" aria-hidden="true"><span class="dot"></span>5 check types · 1 portal</div>
+    <div class="hfl hfl1" aria-hidden="true"><b>80%</b><span>faster vendor onboarding</span></div>
+    <div class="hfl hfl2" aria-hidden="true"><i class="ok"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m3.5 8.5 3 3 6-7"/></svg></i><div><b>Escalation logged</b><span>Owner assigned · ETA 2 days</span></div></div>
+    <div class="hfl hfl3" aria-hidden="true"><span class="lbl">SLA compliance</span><b>92%</b><em>↑ 2.1% vs last month</em></div>
+    <div class="hfl hfl4" aria-hidden="true"><span class="dot"></span>5 check types · 1 portal</div>
   </div>
   <div class="visa reveal">
     <div><small>Company</small><b>SpringVerify</b></div>
@@ -698,7 +699,7 @@ h2 em{color:inherit}
 
 <footer class="vf" id="contact">
   <div class="wrap">
-    <h2 class="px">Got a messy problem? Let's make it calm.</h2>
+    <h2 class="px">Have a complex problem? Let's make it simple.</h2>
     <p>I'm open to product design roles in Bangalore or remote. Usually replies within a day.</p>
     <div class="vfb"><a class="gcta big" href="mailto:kulkarni29.abhishek@gmail.com">Email me <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 12 12 4M5 4h7v7"/></svg></a><a class="tl" href="https://www.linkedin.com/in/abhishek-kulkarni-9b721b113" target="_blank" rel="noopener">LinkedIn <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 12 12 4M5 4h7v7"/></svg></a></div>
     <div class="vfl"><span>Bangalore, India</span><nav><a href="/">All work</a><a href="/resume.pdf" target="_blank" rel="noopener">Résumé</a><a href="https://www.linkedin.com/in/abhishek-kulkarni-9b721b113" target="_blank" rel="noopener">LinkedIn</a></nav><span>© 2026 Abhishek Kulkarni</span></div>
